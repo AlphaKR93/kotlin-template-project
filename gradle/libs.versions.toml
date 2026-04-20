@@ -1,0 +1,7 @@
+[versions]
+kotlin = "2.3.20"
+kotlin-jvm = "25"
+
+[libraries]
+
+[plugins]
